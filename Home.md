@@ -1,6 +1,6 @@
 This Project contains the library and simulation for a LED Table made with LED stripes in different arrangements.
 
-# Arduino API
+# Arduino Documentation
 
 Command | Description
 --- | ---
