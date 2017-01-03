@@ -4,7 +4,7 @@ The Tetris example provides a full functional Tetris Game by using a SNES contro
 
 The controls are:
 Command | Key
----|---
+--- | ---
 Turn | UP
 Left | LEFT
 Right | RIGHT
